@@ -1,0 +1,11 @@
+{
+  "name": "MokemonGo — 우리 동네 몬스터 탐험",
+  "short_name": "MokemonGo",
+  "description": "오리지널 모코몬을 발견하고 포획하는 모바일 탐험 게임",
+  "lang": "ko",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f6ec",
+  "theme_color": "#183f2b",
+  "orientation": "portrait"
+}
